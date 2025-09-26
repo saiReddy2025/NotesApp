@@ -1,0 +1,12 @@
+NotesApp
+│── NotesApp.java # Source code
+│── notes.txt # File storing notes (auto-generated)
+│── README.md # Documentation
+
+
+---
+
+##▶️ How to Run
+1. Open terminal in project folder:
+   ```bash
+   cd "C:\Users\gvsai\OneDrive\Desktop\NotesApp" 
